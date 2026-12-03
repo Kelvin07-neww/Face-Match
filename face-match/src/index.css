@@ -1,0 +1,24 @@
+/* Reset global minimal — styling aplikasi ada di App.jsx */
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0c1822;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
